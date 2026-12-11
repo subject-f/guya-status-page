@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 451,
-    "timeDay": 755,
-    "timeWeek": 431,
-    "timeMonth": 502,
+    "timeDay": 212,
+    "timeWeek": 405,
+    "timeMonth": 496,
     "timeYear": 448,
     "dailyMinutesDown": {
       "2026-02-04": 25,
@@ -26,16 +26,16 @@
     "icon": "https://raw.githubusercontent.com/appu1232/guyamoe/develop/static_global/logo.png",
     "slug": "guya-moe-proxied",
     "status": "up",
-    "uptime": "65.15%",
+    "uptime": "65.16%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "54.71%",
-    "time": 6341,
-    "timeDay": 749,
-    "timeWeek": 296,
-    "timeMonth": 285,
-    "timeYear": 6219,
+    "uptimeYear": "54.91%",
+    "time": 6338,
+    "timeDay": 117,
+    "timeWeek": 286,
+    "timeMonth": 283,
+    "timeYear": 6210,
     "dailyMinutesDown": {
       "2026-05-24": 1131,
       "2026-05-23": 1440,
@@ -200,8 +200,7 @@
       "2025-12-15": 1440,
       "2025-12-14": 1440,
       "2025-12-13": 1440,
-      "2025-12-12": 1440,
-      "2025-12-11": 1440
+      "2025-12-12": 1440
     }
   }
 ]
